@@ -1,0 +1,29 @@
+{
+  "name": "solar-positions",
+  "version": "1.1.0",
+  "description": "Accurate sun position, sunrise/sunset and clear-sky solar estimates for any location, using the NOAA algorithm",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": ["solar", "sun-position", "sunrise", "sunset", "azimuth", "solar-panel", "noaa", "typescript"],
+  "author": "Om Tayal",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
